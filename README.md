@@ -85,15 +85,15 @@ Hi! I'm **Mubassim Ahmed Khan**, a Computer Science student and developer focuse
 <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2023 - To: 16 December 2026
+From: 06 December 2023 - To: 17 December 2026
 
-Total Time: 1,498 hrs 13 mins
+Total Time: 1,501 hrs 35 mins
 
-TypeScript    585 hrs 11 mins       █████████▒░░░░░░░░░░░░░░░   37.86 %
-Python        326 hrs 28 mins       █████▒░░░░░░░░░░░░░░░░░░░   21.12 %
-JavaScript    322 hrs 2 mins        █████▒░░░░░░░░░░░░░░░░░░░   20.84 %
-Bash          52 hrs 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 %
-Markdown      51 hrs 17 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.32 %
+TypeScript    586 hrs 17 mins       █████████▒░░░░░░░░░░░░░░░   37.84 %
+Python        327 hrs 10 mins       █████▒░░░░░░░░░░░░░░░░░░░   21.12 %
+JavaScript    322 hrs 22 mins       █████▒░░░░░░░░░░░░░░░░░░░   20.81 %
+Bash          52 hrs 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 %
+Markdown      52 hrs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 %
 ```
 
 <!--END_SECTION:waka-->
